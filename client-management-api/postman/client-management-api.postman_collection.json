@@ -1,0 +1,127 @@
+{
+  "info": {
+    "_postman_id": "0baa2381-8ab2-43dc-a24f-14e1c1ad7afc",
+    "name": "Client API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "45289933",
+    "_collection_link": "https://go.postman.co/collection/45289933-0baa2381-8ab2-43dc-a24f-14e1c1ad7afc?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "Clients by id",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/clients/115",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "clients",
+            "115"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Clients",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/clients",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "clients"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "New Client",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n \"name\": \"Maria Silva\",\r\n \"cpf\": \"12345678901\",\r\n \"income\": 6500.0,\r\n \"birthDate\": \"1994-07-20\",\r\n \"children\": 2\r\n}\r\n\r\n",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8080/clients",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "clients"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Client",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n \"name\": \"Maria Silvaaa\",\r\n \"cpf\": \"12345678901\",\r\n \"income\": 7000.0,\r\n \"birthDate\": \"1994-07-20\",\r\n \"children\": 2\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8080/clients/11",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "clients",
+            "11"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Client by id",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/clients/1",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "clients",
+            "1"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
